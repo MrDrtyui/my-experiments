@@ -1,0 +1,25 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ef-route-p0lc3a7o
+  namespace: apps
+  labels:
+    app.kubernetes.io/managed-by: endfield
+    endfield.io/fieldId: helm-ingress-nginx-1
+    endfield.io/routeId: p0lc3a7ofjioh9tf
+  annotations:
+    app.kubernetes.io/managed-by: endfield
+    endfield.io/fieldId: helm-ingress-nginx-1
+    endfield.io/routeId: p0lc3a7ofjioh9tf
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  number: 3000

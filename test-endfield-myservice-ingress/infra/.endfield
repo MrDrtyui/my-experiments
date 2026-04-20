@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "project_path": "/Users/ila/dev/experiments/test-endfield-myservice-ingress/infra",
+  "fields": [
+    {
+      "id": "postgres-postgres-statefulset-0-0",
+      "x": 166.06759976093142,
+      "y": -299.02511858260834,
+      "label": "postgres"
+    },
+    {
+      "id": "helm-prometheus-1",
+      "x": -16.353111612716006,
+      "y": 59.430618724650266,
+      "label": "prometheus"
+    },
+    {
+      "id": "helm-ingress-nginx-2",
+      "x": -377.9088422565081,
+      "y": -61.191833610693905,
+      "label": "ingress-nginx"
+    },
+    {
+      "id": "frontend-deployment-0-3",
+      "x": -86.97022746167197,
+      "y": -132.3080253532756,
+      "label": "frontend"
+    },
+    {
+      "id": "backend-deployment-0-4",
+      "x": -64.63256317293737,
+      "y": -299.34333691517514,
+      "label": "backend"
+    }
+  ]
+}

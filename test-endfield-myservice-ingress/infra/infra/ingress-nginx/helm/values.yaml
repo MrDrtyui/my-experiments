@@ -1,0 +1,8 @@
+ingress-nginx:
+  namespaceOverride: "infra-ingress-nginx"
+  controller:
+    replicaCount: 1
+    service:
+      type: LoadBalancer
+    admissionWebhooks:
+      enabled: false

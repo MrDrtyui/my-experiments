@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "project_path": "/Users/ila/dev/experiments/testredpanda/infra",
+  "fields": [
+    {
+      "id": "node_1776677056597_1",
+      "x": -97.5211417390484,
+      "y": -42.19736523570088,
+      "label": "redpanda"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ef-route-a2rk91ow
+  namespace: infra-monitoring
+  labels:
+    app.kubernetes.io/managed-by: endfield
+    endfield.io/fieldId: helm-ingress-nginx-2
+    endfield.io/routeId: a2rk91ow2us1yvkh
+  annotations:
+    app.kubernetes.io/managed-by: endfield
+    endfield.io/fieldId: helm-ingress-nginx-2
+    endfield.io/routeId: a2rk91ow2us1yvkh
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: grafana.localhost
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: prometheus-grafana
+                port:
+                  number: 80

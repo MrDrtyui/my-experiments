@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  namespace: apps
+  labels:
+    app.kubernetes.io/name: frontend
+    app.kubernetes.io/managed-by: endfield
+    endfield/type: image-deploy
+    endfield/namespace: apps
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: frontend
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: frontend
+        app.kubernetes.io/managed-by: endfield
+    spec:
+      containers:
+        - name: frontend
+          image: docker.io/drtyui/front:0.1.4
+          env:
+            - name: BACKEND_URL
+              value: "http://backend:8080"
